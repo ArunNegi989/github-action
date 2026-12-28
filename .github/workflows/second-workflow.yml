@@ -1,5 +1,7 @@
 name: working workflow
-on: push
+on: 
+  push:
+  workflow_dispatch:
 jobs:
   hello-jobs:
     runs-on: ubuntu-22.04
