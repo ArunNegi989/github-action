@@ -1,4 +1,4 @@
-name : first workflow
+name: first workflow
 
 on: workflow_dispatch
 
@@ -6,7 +6,8 @@ jobs:
   first-job:
     runs-on: ubuntu-22.04
     steps:
-       - name: hello github acition
-         run: echo "hi this is"cancel"
-       - name: by github
-         run: echo "this is commit" 
+      - name: Hello GitHub Action
+        run: echo "hi this is cancel"
+
+      - name: Bye GitHub
+        run: echo "this is commit"
